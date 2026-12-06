@@ -7,8 +7,9 @@ Prints the pixel coordinates. Close the window when done.
 import matplotlib.pyplot as plt
 import matplotlib.image as mpimg
 
-TEMPLATE_PATH = "templates/ribbon/2.png"   # or your preview image
-TICKET_BBOX = (49, 1726, 2957, 2526)       # set to None to use full image
+TEMPLATE_PATH = "templates/ribbon-rband/emerald.png"   # or your preview image
+# TICKET_BBOX = (49, 1726, 2957, 2526)       # set to None to use full image
+TICKET_BBOX = None
 
 def on_click(event):
     if event.xdata is not None and event.ydata is not None:

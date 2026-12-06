@@ -2,3 +2,5 @@ reportlab
 Pillow
 customtkinter
 pyinstaller
+qrcode[pil]
+openpyxl

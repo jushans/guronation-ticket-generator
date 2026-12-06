@@ -19,7 +19,7 @@ FOLIO = (8.5 * inch, 13 * inch)
 # CONSTANTS
 # =============================================================================
 
-TEMPLATE_PATH = "templates/ribbon/2.png"
+TEMPLATE_PATH = "templates/ribbon-and-rband/14.png"
 TICKET_BBOX = (49, 1726, 2957, 2526)
 
 NUMBER_LIST = "1, 2, 44, 100"
@@ -41,6 +41,13 @@ NUMBER_POSITIONS = [
     (2679, 430, 90),         # FOOD
     (2857, 430, 90),         # RAFFLE
 ]
+
+[(83, 1321, 90),
+(1575, 1377, 90),
+(1678, 1372, 90),
+(1803, 1377, 90),
+(1855, 1523, 90),
+(1885, 1441, 90)]
 
 PAGE_SIZE = A4
 COLS = 3
